@@ -1,0 +1,14 @@
+{
+  "train": {
+    "roc_auc": 0.9870580274065303,
+    "avg_precision": 0.9050588530921617
+  },
+  "val": {
+    "roc_auc": 1.0,
+    "avg_precision": 1.0
+  },
+  "test": {
+    "roc_auc": 0.959842995169082,
+    "avg_precision": 0.7236121472004293
+  }
+}
